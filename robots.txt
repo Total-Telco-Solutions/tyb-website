@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tyb.co.nz/sitemap.xml
